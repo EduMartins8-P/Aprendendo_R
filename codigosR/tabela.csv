@@ -1,0 +1,21 @@
+Posicao,Time,Pontos,Jogos,Vitorias,Empates,Derrotas,GolsPro,GolsContra,SaldoGols,Percentual,Ultimas5,Campeonato
+1,Palmeiras,65,30,20,5,5,55,26,29,72,10,libertadores
+2,Flamengo,65,31,19,8,4,61,18,43,69,10,libertadores
+3,Cruzeiro,63,32,18,9,5,46,22,24,65,11,libertadores
+4,Mirassol,56,31,15,11,5,52,31,21,60,10,libertadores
+5,Bahia,52,32,15,7,10,42,38,4,54,9,libertadores
+6,Botafogo,51,32,14,9,9,44,28,16,53,8,libertadores
+7,Fluminense,47,31,14,5,12,37,37,0,50,9,sulAmericana
+8,Sao Paulo,45,32,12,9,11,37,35,2,46,9,sulAmericana
+9,Vasco,42,32,12,6,14,49,46,3,43,9,sulAmericana
+10,Corinthians,42,32,11,9,12,35,37,-2,43,9,sulAmericana
+11,Atletico-MG,40,31,10,10,11,30,32,-2,43,8,sulAmericana
+12,Bragantino,39,32,11,6,15,37,50,-13,40,3,sulAmericana
+13,Gremio,39,32,10,9,13,33,41,-8,40,6,nada
+14,Ceara,38,31,10,8,13,29,29,0,40,4,nada
+15,Internacional,36,32,9,9,14,35,44,-9,37,4,nada
+16,Vitoria,34,32,8,10,14,29,47,-18,35,9,nada
+17,Santos,33,30,8,9,13,31,43,-12,36,5,rebaixamento
+18,Juventude,29,32,8,5,19,26,58,-32,30,6,rebaixamento
+19,Fortaleza,28,30,7,7,16,28,45,-17,31,5,rebaixamento
+20,Sport,17,31,2,11,18,22,51,-29,18,1,rebaixamento
